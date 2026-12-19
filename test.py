@@ -23,7 +23,7 @@ def check(browser,folder,shots=False):
   else:
    before=p.inner_text('article')
    p.locator('button').last.click()
-   if p.locator('input').count():p.locator('button').first.click()
+   if p.locator('input').count():p.get_by_role("button",name="●").first.click()
    assert before!=p.inner_text('article')
  if shots:
   p.set_viewport_size(dict(width=800,height=630))
